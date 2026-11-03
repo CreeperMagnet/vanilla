@@ -1,10 +1,10 @@
 {
     size: [10, 10, 10],
     data: [
-        {pos: [1, 0, 6], state: "minecraft:podzol{snowy:false}"},
-        {pos: [1, 0, 7], state: "minecraft:podzol{snowy:false}"},
-        {pos: [2, 0, 6], state: "minecraft:podzol{snowy:false}"},
-        {pos: [2, 0, 7], state: "minecraft:jigsaw{orientation:up_north}", nbt: {components: {}, final_state: "minecraft:dirt", id: "minecraft:jigsaw", joint: "rollable", name: "minecraft:bottom", placement_priority: 0, pool: "minecraft:abandoned_camp/trees/thick_spruce", selection_priority: 0, target: "minecraft:bottom"}},
+        {pos: [0, 0, 8], state: "minecraft:podzol{snowy:false}"},
+        {pos: [0, 0, 9], state: "minecraft:jigsaw{orientation:up_south}", nbt: {components: {}, final_state: "minecraft:dirt", id: "minecraft:jigsaw", joint: "rollable", name: "minecraft:bottom", placement_priority: 0, pool: "minecraft:abandoned_camp/trees/thick_spruce", selection_priority: 0, target: "minecraft:bottom"}},
+        {pos: [1, 0, 8], state: "minecraft:podzol{snowy:false}"},
+        {pos: [1, 0, 9], state: "minecraft:podzol{snowy:false}"},
         {pos: [3, 0, 3], state: "minecraft:oxidized_copper_chest{facing:north,type:single,waterlogged:false}", nbt: {Items: [], LootTable: "minecraft:chests/abandoned_camp_secret_chest", components: {}, id: "minecraft:chest"}},
         {pos: [4, 0, 4], state: "minecraft:dirt"},
         {pos: [4, 0, 5], state: "minecraft:dirt_path"},
@@ -85,7 +85,7 @@
         "minecraft:dirt",
         "minecraft:mossy_cobblestone",
         "minecraft:dirt_path",
-        "minecraft:jigsaw{orientation:up_north}",
+        "minecraft:jigsaw{orientation:up_south}",
         "minecraft:oxidized_copper_chest{facing:north,type:single,waterlogged:false}",
         "minecraft:jigsaw{orientation:east_up}",
         "minecraft:barrel{facing:east,open:false}",
