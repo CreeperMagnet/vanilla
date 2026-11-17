@@ -14,14 +14,14 @@
       "minecraft:block_state",
       "minecraft:this_entity",
       "minecraft:origin",
-      "minecraft:tool",
-      "minecraft:block_entity"
+      "minecraft:block_entity",
+      "minecraft:tool"
     ],
     "required": [
-      "minecraft:this_entity",
-      "minecraft:origin",
       "minecraft:block_state",
-      "minecraft:tool"
+      "minecraft:this_entity",
+      "minecraft:tool",
+      "minecraft:origin"
     ]
   },
   "minecraft:advancement_reward": {
@@ -56,12 +56,12 @@
   },
   "minecraft:block": {
     "allowed": [
-      "minecraft:block_entity",
-      "minecraft:origin",
       "minecraft:block_state",
       "minecraft:tool",
       "minecraft:explosion_radius",
-      "minecraft:this_entity"
+      "minecraft:this_entity",
+      "minecraft:origin",
+      "minecraft:block_entity"
     ],
     "required": [
       "minecraft:tool",
@@ -72,10 +72,10 @@
   "minecraft:block_interact": {
     "allowed": [
       "minecraft:block_state",
-      "minecraft:origin",
       "minecraft:interacting_entity",
-      "minecraft:tool",
-      "minecraft:block_entity"
+      "minecraft:origin",
+      "minecraft:block_entity",
+      "minecraft:tool"
     ],
     "required": [
       "minecraft:origin",
@@ -84,13 +84,13 @@
   },
   "minecraft:block_use": {
     "allowed": [
-      "minecraft:origin",
       "minecraft:this_entity",
+      "minecraft:origin",
       "minecraft:block_state"
     ],
     "required": [
-      "minecraft:origin",
       "minecraft:this_entity",
+      "minecraft:origin",
       "minecraft:block_state"
     ]
   },
@@ -114,8 +114,8 @@
   },
   "minecraft:command_compute_entity": {
     "allowed": [
-      "minecraft:origin",
       "minecraft:this_entity",
+      "minecraft:origin",
       "minecraft:target_entity"
     ],
     "required": [
@@ -125,10 +125,10 @@
   },
   "minecraft:command_compute_position": {
     "allowed": [
+      "minecraft:block_state",
       "minecraft:this_entity",
       "minecraft:block_entity",
-      "minecraft:origin",
-      "minecraft:block_state"
+      "minecraft:origin"
     ],
     "required": [
       "minecraft:origin",
@@ -166,16 +166,16 @@
   },
   "minecraft:container_process": {
     "allowed": [
-      "minecraft:block_entity",
-      "minecraft:origin",
+      "minecraft:block_state",
       "minecraft:container",
-      "minecraft:block_state"
+      "minecraft:block_entity",
+      "minecraft:origin"
     ],
     "required": [
-      "minecraft:block_entity",
-      "minecraft:origin",
+      "minecraft:block_state",
       "minecraft:container",
-      "minecraft:block_state"
+      "minecraft:block_entity",
+      "minecraft:origin"
     ]
   },
   "minecraft:empty": {
@@ -184,29 +184,29 @@
   },
   "minecraft:enchanted_damage": {
     "allowed": [
-      "minecraft:origin",
-      "minecraft:direct_attacking_entity",
-      "minecraft:attacking_entity",
-      "minecraft:this_entity",
       "minecraft:enchantment_level",
-      "minecraft:damage_source"
+      "minecraft:this_entity",
+      "minecraft:attacking_entity",
+      "minecraft:direct_attacking_entity",
+      "minecraft:damage_source",
+      "minecraft:origin"
     ],
     "required": [
+      "minecraft:enchantment_level",
       "minecraft:this_entity",
       "minecraft:origin",
-      "minecraft:enchantment_level",
       "minecraft:damage_source"
     ]
   },
   "minecraft:enchanted_entity": {
     "allowed": [
-      "minecraft:origin",
       "minecraft:this_entity",
+      "minecraft:origin",
       "minecraft:enchantment_level"
     ],
     "required": [
-      "minecraft:origin",
       "minecraft:this_entity",
+      "minecraft:origin",
       "minecraft:enchantment_level"
     ]
   },
@@ -222,42 +222,42 @@
   },
   "minecraft:enchanted_location": {
     "allowed": [
-      "minecraft:this_entity",
       "minecraft:enchantment_active",
-      "minecraft:origin",
-      "minecraft:enchantment_level"
+      "minecraft:enchantment_level",
+      "minecraft:this_entity",
+      "minecraft:origin"
     ],
     "required": [
-      "minecraft:this_entity",
       "minecraft:enchantment_active",
-      "minecraft:origin",
-      "minecraft:enchantment_level"
+      "minecraft:enchantment_level",
+      "minecraft:this_entity",
+      "minecraft:origin"
     ]
   },
   "minecraft:entity": {
     "allowed": [
       "minecraft:origin",
-      "minecraft:direct_attacking_entity",
-      "minecraft:attacking_entity",
       "minecraft:this_entity",
+      "minecraft:attacking_entity",
+      "minecraft:direct_attacking_entity",
       "minecraft:last_damage_player",
       "minecraft:damage_source"
     ],
     "required": [
+      "minecraft:this_entity",
       "minecraft:damage_source",
-      "minecraft:origin",
-      "minecraft:this_entity"
+      "minecraft:origin"
     ]
   },
   "minecraft:entity_interact": {
     "allowed": [
       "minecraft:tool",
-      "minecraft:interacting_entity",
-      "minecraft:target_entity"
+      "minecraft:target_entity",
+      "minecraft:interacting_entity"
     ],
     "required": [
-      "minecraft:target_entity",
-      "minecraft:tool"
+      "minecraft:tool",
+      "minecraft:target_entity"
     ]
   },
   "minecraft:equipment": {
@@ -283,40 +283,40 @@
   },
   "minecraft:generic": {
     "allowed": [
-      "minecraft:container",
-      "minecraft:damage_source",
+      "minecraft:origin",
+      "minecraft:additional_cost_component_allowed",
+      "minecraft:block_entity",
+      "minecraft:direct_attacking_entity",
       "minecraft:explosion_radius",
       "minecraft:target_entity",
-      "minecraft:origin",
-      "minecraft:enchantment_level",
+      "minecraft:damage_source",
+      "minecraft:enchantment_active",
       "minecraft:block_state",
-      "minecraft:additional_cost_component_allowed",
-      "minecraft:last_damage_player",
-      "minecraft:attacking_entity",
-      "minecraft:this_entity",
-      "minecraft:block_entity",
+      "minecraft:enchantment_level",
       "minecraft:tool",
-      "minecraft:interacting_entity",
-      "minecraft:direct_attacking_entity",
-      "minecraft:enchantment_active"
+      "minecraft:attacking_entity",
+      "minecraft:container",
+      "minecraft:last_damage_player",
+      "minecraft:this_entity",
+      "minecraft:interacting_entity"
     ],
     "required": [
-      "minecraft:container",
-      "minecraft:damage_source",
+      "minecraft:origin",
+      "minecraft:additional_cost_component_allowed",
+      "minecraft:block_entity",
+      "minecraft:direct_attacking_entity",
       "minecraft:explosion_radius",
       "minecraft:target_entity",
-      "minecraft:origin",
-      "minecraft:enchantment_level",
+      "minecraft:damage_source",
+      "minecraft:enchantment_active",
       "minecraft:block_state",
-      "minecraft:additional_cost_component_allowed",
-      "minecraft:last_damage_player",
-      "minecraft:attacking_entity",
-      "minecraft:this_entity",
-      "minecraft:block_entity",
+      "minecraft:enchantment_level",
       "minecraft:tool",
-      "minecraft:interacting_entity",
-      "minecraft:direct_attacking_entity",
-      "minecraft:enchantment_active"
+      "minecraft:attacking_entity",
+      "minecraft:container",
+      "minecraft:last_damage_player",
+      "minecraft:this_entity",
+      "minecraft:interacting_entity"
     ]
   },
   "minecraft:gift": {
@@ -331,16 +331,16 @@
   },
   "minecraft:hit_block": {
     "allowed": [
-      "minecraft:this_entity",
-      "minecraft:origin",
+      "minecraft:block_state",
       "minecraft:enchantment_level",
-      "minecraft:block_state"
+      "minecraft:this_entity",
+      "minecraft:origin"
     ],
     "required": [
-      "minecraft:this_entity",
-      "minecraft:origin",
+      "minecraft:block_state",
       "minecraft:enchantment_level",
-      "minecraft:block_state"
+      "minecraft:this_entity",
+      "minecraft:origin"
     ]
   },
   "minecraft:selector": {
@@ -377,13 +377,13 @@
   },
   "minecraft:villager_trade": {
     "allowed": [
-      "minecraft:origin",
       "minecraft:this_entity",
+      "minecraft:origin",
       "minecraft:additional_cost_component_allowed"
     ],
     "required": [
-      "minecraft:origin",
       "minecraft:this_entity",
+      "minecraft:origin",
       "minecraft:additional_cost_component_allowed"
     ]
   }
